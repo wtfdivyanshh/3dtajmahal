@@ -1,0 +1,32 @@
+[hidden]{display:none!important}
+#company{position:fixed;left:4%;top:calc(4% + 53px);display:flex;gap:6px}
+#company button{background:#103c42d9;gap:6px;padding:0 12px;height:41px}
+#company #mic.live{background:#a03624}
+#company #friends.unread:after{content:"";width:8px;height:8px;background:#ffd090;border-radius:50%}
+#social{position:fixed;top:calc(4% + 102px);left:4%;z-index:7;background:#fffff7;color:#123637;padding:16px;border-radius:21px;box-shadow:0 14px 50px #07303144;box-sizing:border-box;width:min(352px,92vw);max-height:calc(96dvh - 115px);overflow:auto;font:15px/1.4 Arial}
+#social,#social *{touch-action:pan-y}
+#social strong{font:normal 25px Georgia;letter-spacing:-.6px}
+#social .row{display:flex;gap:5px;align-items:center;justify-content:space-between}
+#social button{height:38px;font-size:14px;background:#e3eee7;color:#174b46;border:0;padding:0 12px}
+#social button:hover{background:#d2e5dc}
+#social #dismiss{font:24px Arial;min-width:36px;padding:0}
+#social .primary{background:#12625a;color:white}
+#social input{display:block;border:1px solid #c4d3c9;background:white;border-radius:13px;padding:11px;width:100%;min-width:0;box-sizing:border-box;font:16px Arial;user-select:text;touch-action:auto;color:#142f30}
+#social #joinbox button,#social #nickname{margin-top:9px;width:100%;height:44px}
+#social .fine{color:#506665;font-size:13px;margin:10px 0 0}
+#lounge>.row{margin-top:10px}
+#social #leave{color:#944527;background:none}
+#members{max-height:122px;overflow:auto;margin:9px 0}
+#members .row{margin:4px 0}
+#members span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#social #members button,#social #quick button{font-size:13px;height:32px;padding:0 8px}
+#thread{height:clamp(86px,19dvh,170px);overflow:auto;overflow-wrap:anywhere;background:#f0f3e9;border-radius:12px;padding:10px}
+#thread div{padding:4px 0;user-select:text}
+#thread b{color:#17655b}
+#notice,.nametag{position:fixed;pointer-events:none;background:#0c3138df;color:white;border-radius:15px;padding:7px 12px;max-width:70vw;overflow-wrap:anywhere;font:600 13px/1.35 Arial;text-align:center}
+#notice{left:50%;top:22%;transform:translateX(-50%);z-index:9}
+.nametag{font-size:12px;max-width:180px;left:0;top:0;white-space:pre-line}
+#social:focus-within{scroll-padding:16px}
+@media(max-height:560px){#social{top:8px;left:auto;right:3%;max-height:96dvh}#social #thread{height:75px}}
+@media(max-width:390px){#social #quick button{font-size:12px;padding:0 6px}#social{padding:12px}}
+.publicnote{font:14px/1.4 Arial;color:white;text-shadow:0 1px 5px #000;background:#103c42b8;padding:7px 13px;border-radius:17px;margin:12px auto 0;width:fit-content}#members{max-height:125px;overflow:auto}#company button{white-space:nowrap}

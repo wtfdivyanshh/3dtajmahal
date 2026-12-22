@@ -1,0 +1,15 @@
+Taj Mahal walk
+
+The visitor is adapted and simplified in Blender from Man in T-Shirt and Jeans by Grab3D (CC0).
+https://grab3d.com/models/characters/man-in-t-shirt/
+
+The grass, paving, skies and tree models are from Poly Haven (CC0). The trees were rendered into foliage textures using Blender.
+https://polyhaven.com/a/grass_ground
+https://polyhaven.com/a/floor_pavement
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/rosendal_park_sunset_puresky
+https://polyhaven.com/a/jacaranda_tree
+https://polyhaven.com/a/tree_small_02
+
+Architecture incorporates photo details supplied for this project.
+Three.js, GLTFLoader and BufferGeometryUtils are distributed under the MIT license in three-license.txt.

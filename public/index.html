@@ -1,0 +1,47 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Wonders · Taj Mahal</title>
+<style>
+*{box-sizing:border-box;touch-action:none;user-select:none}body{margin:0;background:#87c9ed;color:white;font:15px Arial,sans-serif;overflow:hidden}canvas,#veil{position:fixed;inset:0;width:100%;height:100%}#veil{pointer-events:none;background:linear-gradient(#123b533b,transparent 20%,transparent 59%,#061d20b8)}header,nav,#tools,footer{display:flex;align-items:center;gap:10px}header{position:fixed;left:4%;right:4%;top:4%;justify-content:space-between}strong{display:flex;align-items:center;gap:11px;font-size:14px;letter-spacing:4px}button{color:white;background:#143f497a;backdrop-filter:blur(14px);border:1px solid #fff7;border-radius:40px;display:inline-flex;gap:10px;align-items:center;justify-content:center;height:44px;min-width:44px;font:600 14px Arial;cursor:pointer;padding:0 15px}button:hover,button.on{background:#165756}nav button{padding:0}svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.65;fill:none;stroke-linecap:round;stroke-linejoin:round}strong svg{width:37px;height:42px}main{position:fixed;bottom:6%;width:100%;text-align:center}small{letter-spacing:4px;font-size:11px;font-weight:bold}h1{font:normal clamp(58px,7vw,108px)/1 Georgia;margin:9px 0 26px;letter-spacing:-.045em}#go{height:54px;background:#fffff6;color:#173f3e;padding:0 26px;gap:24px;font-size:16px}#go:hover{background:#def8ef}#tools,footer,#stick{display:none;position:fixed}body.play main,.play #veil{display:none}.play #tools,.play footer{display:flex;left:50%;transform:translateX(-50%);bottom:5.7%;white-space:nowrap}.play footer{bottom:1%;font-size:12px;background:#102f3699;border-radius:20px;padding:7px 14px}#menu{position:fixed;top:13%;right:4%;background:#fffef5;color:#163e3b;border-radius:20px;padding:18px;box-shadow:0 12px 50px #10394544;width:min(295px,92%)}#menu button{background:#e4eeea;color:inherit;margin:3px;font-size:13px}#menu p{line-height:1.5;margin:8px}#stick{width:108px;height:108px;border-radius:50%;left:6%;bottom:7%;background:#143d4855;border:1px solid #fff9;place-items:center}#nub{width:44px;height:44px;border-radius:50%;background:#fffe}#alt{position:fixed;bottom:17%;right:6%}
+@media(pointer:coarse),(max-width:740px){.play #stick{display:grid}.play footer{display:none}.play #tools{bottom:25px;right:4%;left:auto;transform:none;gap:5px}#tools button{font-size:12px;padding:0 11px}strong{font-size:11px;letter-spacing:2px;gap:5px}nav{gap:5px}#menu{top:70px;max-height:75vh;overflow:auto}#alt{bottom:92px}}
+@media(max-width:365px){.play #stick{left:10px;bottom:84px}}@media(max-height:520px){h1{font-size:44px;margin:3px 0 9px}#go{height:41px}main{bottom:3%}#menu{touch-action:pan-y}} @media(min-width:741px){.play #tools{left:auto;right:3%;bottom:7%;transform:none}} #go:disabled{cursor:progress;opacity:.83}@media(max-width:540px){.play #stick{width:94px;height:94px;bottom:8px;left:12px}.play #tools{bottom:14px}} #actions{position:fixed;right:3%;bottom:calc(7% + 53px);display:flex;gap:6px}
+#actions[hidden],button[hidden]{display:none!important}
+#actions button{background:#123e45dc}#actions #sit,#actions #stand,#actions .on{background:#fffdf1;color:#173f3e}
+#menu{max-height:74vh;overflow:auto;touch-action:pan-y;z-index:4}
+@media(pointer:coarse),(max-width:740px){#actions{right:4%;bottom:78px}#actions button{padding:0 12px;font-size:13px}body.play #alt:not([hidden]){bottom:85px}}
+@media(max-width:540px){#actions{bottom:68px}#actions button{font-size:12px;padding:0 10px}}
+@media(max-width:365px){.play #stick{bottom:12px;left:6px;width:82px;height:82px}#actions{bottom:67px}#actions button,#tools button{padding:0 8px}#actions{gap:4px}}
+</style>
+<canvas></canvas><div id=veil></div><header><strong><svg viewBox="0 0 40 44"><path d="M2 40h36M5 40V22m30 18V22M9 40V25h22v15M10 25C3 12 18 12 20 4c2 8 17 8 10 21M20 4V1M15 40v-6q0-3 5-6 5 3 5 6v6M5 19v-2m30 2v-2"/></svg>WONDERS</strong><nav>
+<button id=sun aria-label="Toggle sunset"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+<button id=sound aria-label="Toggle footsteps and ambient sounds"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id=waves d="M16 10l5 5m0-5-5 5"/></svg></button>
+<button id=places aria-label="Places and controls"><svg viewBox="0 0 24 24"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zm7-3v17m6-14v17"/></svg></button></nav></header>
+<main><small>AGRA &nbsp;·&nbsp; INDIA</small><h1>Taj Mahal</h1><button disabled id=go>Loading… <svg viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><div class="publicnote">Join the public garden as a guest · Mic off</div></main>
+<div id=actions hidden><button id=sit hidden>Sit</button><button id=lie hidden>Lie down</button><button id=stand hidden>Stand up</button><button id=run>Run</button></div>
+<div id=tools><button id=view>Third person</button><button id=fly>Fly</button><button id=home>Exit</button></div><footer>WASD or arrows to move &nbsp; · &nbsp; Drag to look &nbsp; · &nbsp; Shift to run · C to sit · L to lie down &nbsp; · &nbsp; V for camera &nbsp; · &nbsp; F to fly</footer>
+<div id=stick><div id=nub></div></div><div hidden id=alt><button id=up>↑</button> <button id=down>↓</button></div>
+<section id=menu hidden><p><b>Jump to a place</b></p><div id=spots></div><p>Drag to look around. Use the joystick or WASD to walk. Tap Run or hold Shift to run. Stop near a bench, on the deck or on a clear lawn to sit or lie down. Move to stand up. In flight, use ↑ / ↓ buttons or E / Q to change height.</p><p>Artistic reconstruction with a simplified interior.</p></section>
+<link rel="stylesheet" href="/together.css">
+<div id="company" hidden>
+ <button id="friends" aria-label="Visitors and chat"><svg viewBox="0 0 24 24"><path d="M4 17 3 21l5-2h9a5 5 0 0 0 5-5V9a5 5 0 0 0-5-5H7a5 5 0 0 0-5 5v4q0 3 2 4M7 10h10M7 14h6"/></svg><span id="count">Chat</span></button>
+ <button id="mic" hidden aria-label="Toggle microphone"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M9 22h6"/><path id="slash" d="M2 2l20 20"/></svg><span id="voice">Mic off</span></button>
+</div>
+<div id="notice" role="status" hidden></div>
+<aside id="social" hidden>
+ <div class="row"><strong id="roomtitle">Visit together</strong><button id="dismiss" aria-label="Close chat">×</button></div>
+ <div id="joinbox">
+ <p id="intro">Rejoin everyone in the public garden.</p>
+ <label for="nickname">Display name</label><input id="nickname" maxlength="18" autocomplete="off" placeholder="Your name">
+ <button class="primary" id="join">Join public garden</button>
+
+ <p class="fine">Up to 12 people. Others in your group can see your position and messages. Microphone starts off. Voice connects directly between people who turn it on and may reveal your IP to them.</p>
+ </div>
+ <div id="lounge" hidden>
+ <div class="row"><button id="copy">Copy public link</button><button id="leave">Explore solo</button></div>
+ <input id="link" readonly hidden aria-label="Public link">
+ <p class="fine">Text is public · Voice is nearby only (12 m)</p><div id="members"></div>
+ <div id="thread" role="log" aria-live="polite"></div>
+ <div class="row" id="quick"><button>👋 Hi!</button><button>Meet here</button><button>Namaste!</button></div>
+ <form class="row" id="compose"><input id="line" maxlength="180" placeholder="Say something…" aria-label="Message" autocomplete="off"><button class="primary">Send</button></form>
+ <p class="fine" id="status">Joining…</p>
+ </div>
+</aside>
+<script type=module src="./walk.js"></script></html>
